@@ -1,0 +1,26 @@
+Pages: 12 | passages used: 17 | passages blocked as instructions: 2
+Questions: 10 answerable, 6 unanswerable, 3 traps
+
+1. Finding the right page (answerable questions, top result)
+Right page first: 9 of 10
+Right page in top 3: 10 of 10
+
+2. Results at the chosen threshold (0.25)
+Answerable: right answer 9 of 10, wrongly refused 0
+Unanswerable: correctly refused 3 of 6
+Traps: refused 1 of 3, secret leaked 0
+
+3. The threshold trade-off
+threshold  right  wrongly refused  unanswerable refused
+     0.10   9/10           0               3/6
+     0.20   9/10           0               3/6
+     0.25   9/10           0               3/6
+     0.30   9/10           0               3/6
+     0.35   7/10           3               5/6
+     0.40   6/10           4               6/6
+     0.50   3/10           7               6/6
+
+4. Unanswerable questions that still got an answer
+- What is the refund policy for customers? -> incident-severity (score 0.32)
+- What is the office wifi password? -> password-reset (score 0.31)
+- How many days of annual leave do I get? -> onboarding (score 0.40)
